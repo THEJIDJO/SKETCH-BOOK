@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><title>Скетчбук</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav><button id="edit">✎ Редактировать</button><button id="add" hidden>+ Фото</button><button id="clear" hidden>Очистить</button><button id="color" hidden>Цвет</button><button id="decor" hidden>Декор</button></nav>
+<p id="info"></p>
+<input type="file" id="file" accept="image/*" multiple hidden>
+<script src="three.min.js"></script>
+<script src="app.js"></script>
+</body></html>
